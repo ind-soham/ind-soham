@@ -15,7 +15,7 @@ I like understanding how things work under the hood. I started with Arduino to s
 **Stack:** `Python` · `JavaScript` · `HTML/CSS` · `Arduino` · `Git`
 
 ## `> projects
-<table> <tr> <td width="50%"><a href="https://ind-soham.github.io/bluetooth-robot.html"><img src="card-rover.svg" alt="Bluetooth Rover" width="400"></a></td> <td width="50%"><a href="https://ind-soham.github.io/smart-city.html"><img src="card-smartcity.svg" alt="Smart City Prototype" width="400"></a></td> </tr> </table>
+<table> <tr> <td width="50%"><a href="https://ind-soham.github.io/bluetooth-robot.html"><img src="card-rover.svg" alt="Bluetooth Rover" width="400"></a></td> <td width="50%"><a href="https://ind-soham.github.io/card-zydeck.svg"><img src="card-zydeck.svg" alt="zydeck micropad" width="400"></a></td> </tr> </table>
 
 ## `> connect`
 
