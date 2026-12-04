@@ -12,7 +12,7 @@
 
 I like understanding how things work under the hood. I started with Arduino to see code move something in the physical world, and I'm now building up web and software skills too.
 
-**Stack:** `C++` · `Python` · `JavaScript` · `HTML/CSS` · `Arduino` · `Git`
+**Stack:** `Python` · `JavaScript` · `HTML/CSS` · `Arduino` · `Git`
 
 ## `> projects
 <table> <tr> <td width="50%"><a href="https://ind-soham.github.io/bluetooth-robot.html"><img src="card-rover.svg" alt="Bluetooth Rover" width="400"></a></td> <td width="50%"><a href="https://ind-soham.github.io/smart-city.html"><img src="card-smartcity.svg" alt="Smart City Prototype" width="400"></a></td> </tr> </table>
